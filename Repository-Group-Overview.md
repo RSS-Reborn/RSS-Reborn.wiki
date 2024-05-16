@@ -18,3 +18,5 @@ This page lists the various repositories that fall under RSS: Reborn.
 ### RSS-Neptune
 ### RSS-AsteroidBelt
 ### RSS-KupierBelt
+### RSSVE-Configs
+### RSSVE-Textures
