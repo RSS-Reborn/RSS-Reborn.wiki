@@ -1,2 +1,3 @@
 - [Home](https://github.com/RSS-Reborn/RSS-Reborn/wiki)
 - [Repository Group Overview](https://github.com/RSS-Reborn/RSS-Reborn/wiki/Repository-Group-Overview)
+- [Installation](https://github.com/RSS-Reborn/RSS-Reborn/wiki/Installation)
