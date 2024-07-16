@@ -19,8 +19,17 @@ https://github.com/KSP-CKAN/CKAN/releases
 <br/><br/>
 
 # Automatic Installation (thank you @drobie22)
-https://github.com/drobie22/RSS-Reborn-Installer/releases
 
+RSS-Reborn now has an automatic installation option! 
+
+Download: https://github.com/drobie22/RSS-Reborn-Installer/releases
+
+<sub><sup> Example Wizard Page </sup></sub>
+
+![v1uiwizard](https://github.com/user-attachments/assets/0a9d335c-25f6-4127-8670-86e325d6fd41)
+
+
+<br/><br/>
 # Manual Installation
 
 You will need to remove folders previously installed by CKAN, it is important that after removing these you do not update them through CKAN
