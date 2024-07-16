@@ -18,7 +18,10 @@ https://github.com/KSP-CKAN/CKAN/releases
 ---
 <br/><br/>
 
-# Installation
+# Automatic Installation (thank you @drobie22)
+https://github.com/drobie22/RSS-Reborn-Installer/releases
+
+# Manual Installation
 
 You will need to remove folders previously installed by CKAN, it is important that after removing these you do not update them through CKAN
 1. Remove the following folders from your GameData:
