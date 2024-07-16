@@ -99,6 +99,8 @@ RSS-Luna | [Releases](https://github.com/RSS-Reborn/RSS-Luna/releases)
 
 RSS-Mars | [Releases](https://github.com/RSS-Reborn/RSS-Mars/releases)
 
+RSS-MarsMoons | [Releases](https://github.com/RSS-Reborn/RSS-MarsMoons/releases)
+
 RSS-Jupiter | [Releases](https://github.com/RSS-Reborn/RSS-Jupiter/releases)
 
 RSS-Saturn | [Releases](https://github.com/RSS-Reborn/RSS-Saturn/releases)
