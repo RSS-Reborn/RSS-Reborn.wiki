@@ -15,6 +15,14 @@ It is recommended that you install RP-1 first via CKAN which can be found here:
 
 https://github.com/KSP-CKAN/CKAN/releases
 
+<br/><br/>
+If you are currently using the Google Doc version of RSS-Reborn, it is important to _completely_ remove it before hand as the two versions aren't compatible, this includes:
+- RSS-Configs
+- RSS-Terrain
+- RSS-Textures
+- RSSVE-Configs
+- RSSVE-Textures
+
 ---
 <br/><br/>
 
