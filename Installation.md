@@ -55,6 +55,7 @@ You will need to remove folders previously installed by CKAN, it is important th
 3. Install EVE and Scatterer from blackrack's [patreon](https://www.patreon.com/blackrack).
 
     a. Do **not** use StockVolumetricClouds
+
     b. Do **not** use StockScattererConfigs
 <br/><br/>
 4. Verify that [Parallax](https://github.com/Gameslinx/Tessellation/releases) is installed, install only Parallax_ScatterTextures, Parallax_StockTextures is **not** required and can break things.
@@ -70,7 +71,7 @@ You will need to remove folders previously installed by CKAN, it is important th
    - This folder should be called `RSS-Terrain` when properly extracted
 <br/><br/>
 7. Download one of each of the texture packs below, you must download one of each pack.
-   - Open the zip, open the zip's file structure until you see `GameData`, open the zip's `GameData` folder, you should see `RSS-Textures`, extract  `RSS-Tetxures` into your KSP's `GameData` folder.
+   - Open the zip, open the zip's file structure until you see `GameData`, open the zip's `GameData` folder, you should see `RSS-Textures`, extract  `RSS-Textures` into your KSP's `GameData` folder.
    - Each zip's `RSS-Textures` folder will merge together creating a single large `RSS-Textures` folder
    - You only need one the resolutions, for example you do not need to install both `Earth32k` and `Earth64k`, only one of them.
 <br/><br/>
